@@ -3,6 +3,7 @@
 **Argflow** is a fast, lightweight, and modular argument parser for Python.
 It is designed as a **simpler alternative to `argparse`**, ideal for small to medium CLI scripts.
 
+**NOTE:** Argflow is coming back soon after a long break, bringing bug fixes, new problem-solving capabilities, and the simple, easy-to-use API you've always known.
 
 ## Features
 
